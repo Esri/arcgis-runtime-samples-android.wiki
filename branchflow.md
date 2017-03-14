@@ -8,8 +8,8 @@ We follow a branching strategy that allows us to always have an update to date b
 ### Other branchs
 All other branches detailed here are branched off of either the **master** or **develop** branch and merged back into the respective branches when ready for release PR's. The determination of which branch to use depends on what version of the SDK you are targeting with the branch.
 
-- Feature branchs are typically a new sample being introduced to the repository.  They should be named representing the sample they are featuring, e.g. `dop/query-related-tables` would represent a new Query Related Tables sample.  
-- Hotfix branches are used for fixes to exisiting samples.  
+- Feature branchs are typically a new sample being introduced to the SDK.  They should be named representing the sample they are featuring, e.g. `dop/query-related-tables` would represent a new Query Related Tables sample.  
+- Hotfix branches are used for fixes to exisiting samples.  They should be named representing the fix, e.g. `dop/fix-change-basemaps` and can include an issue number if one exists, and always include issue number in the PR for tracking.
 - Backport branches are similar to hotfixes except they are for previous releases so you don't branch off of **master** or **develop**, instead you branch from a release tag representing the version you want to provide the fix for merge back to that tag when ready for release PR, then update the release. 
 
 #### Branch format
