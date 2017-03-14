@@ -3,7 +3,8 @@ We follow a branching strategy that allows us to always have an up to date branc
 
 ## Branches
 - **master** There is only one release branch, `master`.  This branch is the current release standard branch.  
-- **develop** This is the next release branch and will include details on which pre-release it is targeting.  
+- **develop** This is the next release branch and will include details on which pre-release it is targeting. This branch is not a public development branch as it will use our internal artifactory server repository to build samples against non-released daily builds of the SDK.
+- **beta** This is a branch representing the occasion we should release a pre-release version of the SDK, e.g. beta. This branch is intended for public pre-release use of the SDK and will build from a public distribution of the SDK in pre-release form.  
 
 ### Other branches
 All other branches detailed here are branched off of either the **master** or **develop** branch and merged back into the respective branches when ready for release PR's. The determination of which branch to use depends on what version of the SDK you are targeting with the branch.
