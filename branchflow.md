@@ -1,4 +1,4 @@
-# BranchFlow
+# A slight alteration to [GitFlow](https://datasift.github.io/gitflow/IntroducingGitFlow.html)
 We follow a branching strategy that allows us to always have an update to date branch in sync with the latest release of the [ArcGIS Android SDK](https://developers.arcgis.com/android/) and a next release branch where new API updates or samples exist in a pre-release state.  
 
 ## Branches
