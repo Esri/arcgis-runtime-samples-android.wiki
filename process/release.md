@@ -20,7 +20,7 @@ $ git tag -ln
 $ git checkout -b [branchname] [tag]
 ```
 
-Where [branchname] = the name you want to use & [tag] represents the tag you want your branch to point to.  
+Where `[branchname]` = the name you want to use & `[tag]` represents the tag you want your branch to point to.  
 
 ----------------------------------
 [Wiki Home](Home)
