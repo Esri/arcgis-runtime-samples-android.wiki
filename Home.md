@@ -3,4 +3,4 @@ Welcome to the ArcGIS Runtime SDK for Android Samples.  Each sample is a fully f
 
 ## Process
 - [Branches explained](branchflow)
-- [Versions & Tags](version)
+- [Versions & Tags](release)
