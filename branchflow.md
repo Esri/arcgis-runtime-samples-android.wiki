@@ -18,3 +18,6 @@ NOTE: Be aware that we need to keep our **develop** branch synced with our **mas
 
 #### Branch format
 It is recommended to prefix all branches with your name, initials, or something that represents your branch. This creates a folder hierarchy with a file named for your branch.  If you create a branch named `john/foo`, git will create a file named `foo` in `.git/refs/head/john/`. Because of this you can only create one forward slash `/` in a branch name as you can't create a file in another file.    
+
+----------------------------------
+[Wiki Home](Home)
