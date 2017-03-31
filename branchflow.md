@@ -14,7 +14,7 @@ All other branches detailed here are branched off of either the **master** or **
 
 NOTE: Be aware that we need to keep our **develop** branch synced with our **master** branch as new samples and hotfixes come in to the current release we want to ensure that the **develop** branch picks them up as well. 
 
-- Backport branches are similar to hotfixes except they are for previous releases so you don't branch off of **master** or **develop**, instead you branch from a release tag representing the version you want to provide the fix for and merge back to that tag when ready for release PR, then update the release. 
+- Backport branches are similar to hotfixes except they are for previous releases so you don't branch off of **master** or **develop**, instead you branch from a [tag](release) representing the version you want to provide the fix for and merge back to that tag when ready for a Pull Request. 
 
 #### Branch format
 It is recommended to prefix all branches with your name, initials, or something that represents your branch. This creates a folder hierarchy with a file named for your branch.  If you create a branch named `john/foo`, git will create a file named `foo` in `.git/refs/head/john/`. Because of this you can only create one forward slash `/` in a branch name as you can't create a file in another file.    
