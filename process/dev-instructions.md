@@ -83,7 +83,7 @@ $ git merge upstream/master
 Once the project is cloned to disk you can import into Android Studio:
 
 * From the toolbar select **File > Import Project**, or **Import Non-Android Studio project** from the Welcome Quick Start.
-* Navigate to **arcgis-runtime-samples-android** > **/java** or **/kotlin** project folder,  directory and click **OK**
+* Navigate to **arcgis-runtime-samples-android/java** or **arcgis-runtime-samples-android/kotlin** project folder,  directory and click **OK**
 
 ## ArcGIS Android dependency
 The latest ArcGIS Android SDK compile dependency is defined for all sample modules in the root project build.gradle.  This is the only place where you need to define the dependency to the ArcGIS Android SDK.
