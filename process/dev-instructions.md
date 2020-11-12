@@ -98,13 +98,13 @@ subprojects{
 }
 ```
 
-Our SDK is hosted in our public maven repository hosted by Bintray.  Our repository url is added to the projects root build.gradle file.
+Our SDK is hosted in our public maven repository hosted by JFrog.  Our repository url is added to the projects root build.gradle file.
 
 ```groovy
 repositories {
     jcenter()
     maven {
-        url 'https://esri.bintray.com/arcgis'
+        url 'https://esri.jfrog.io/artifactory/arcgis'
     }
 }
 ```
