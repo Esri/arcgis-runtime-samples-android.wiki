@@ -115,5 +115,12 @@ You should now be able to run any of the included samples.  We will use the `set
 * Select `set-map-initial-location` from the **Select Run/Debug Configuration** drop down
 * Click the **Run** button
 
+## Troubleshooting
+
+- Q: Gradle complains about `SdkPlatformNotFoundException`?
+    - A: Check if your Android SDK version is the same as in the [prerequisites](https://github.com/Esri/arcgis-runtime-samples-android#prerequisites) section.
+- Q: Unable to find System Image in Emulator in Android Studio with Google APIs?
+    - A: Please download the simulator in AVD Manager.
+
 ----------------------------------
 [Wiki Home](Home)
