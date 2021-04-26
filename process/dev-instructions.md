@@ -71,7 +71,7 @@ $ git fetch upstream
 $ git checkout master
 ```
 
-- Merge changes from `upstream/master` into  your local `master` branch which syncs your forks `master` branch with our samples repository.
+- Merge changes from `upstream/master` into your local `master` branch which syncs your forks `master` branch with our samples repository.
 
 ```
 $ git merge upstream/master
@@ -91,7 +91,7 @@ subprojects{
     afterEvaluate {project ->
         if(project.hasProperty("dependencies")){
             dependencies {
-                compile 'com.esri.arcgisruntime:arcgis-android:100.0.0'
+                compile 'com.esri.arcgisruntime:arcgis-android:100.11.0'
             }
         }
     }
@@ -110,9 +110,9 @@ repositories {
 ```
 
 ## Run a sample
-You should now be able to run any of the included samples.  We will use the `set-map-initial-location` sample as an example.
+You should now be able to run any of the included samples.  We will use the `display-map` sample as an example.
 
-* Select `set-map-initial-location` from the **Select Run/Debug Configuration** drop down
+* Select `display-map` from the **Select Run/Debug Configuration** drop down
 * Click the **Run** button
 
 ## Troubleshooting
