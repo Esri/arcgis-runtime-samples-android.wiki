@@ -102,7 +102,7 @@ Our SDK is hosted in our public maven repository hosted by JFrog.  Our repositor
 
 ```groovy
 repositories {
-    jcenter()
+    mavenCentral()
     maven {
         url 'https://esri.jfrog.io/artifactory/arcgis'
     }
